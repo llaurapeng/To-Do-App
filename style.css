@@ -1,0 +1,125 @@
+/* Apply Quicksand font to entire page */
+body, input, button, ul, li, .day {
+  font-family: 'Quicksand', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Container styling with flex layout */
+#container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 0;
+}
+
+/* Each day box styling */
+.day {
+  border: none;
+  padding: 10px;
+  margin: 5px;
+  width: 150px;
+  text-align: center;
+  border-radius: 20px;
+  background: linear-gradient(to bottom, #FAC3D1, #FCA7F7);
+  font-weight: bold;
+  color: white;
+}
+
+/* Task completed styling */
+.checked {
+  text-decoration: line-through;
+  color: white;
+}
+
+/* Input text styling */
+input[type="text"] {
+  border: none;
+  border-radius: 20px;
+  color: #FF9FD6;
+  padding: 5px 10px;
+  width: calc(100% - 20px); /* fit nicely inside container */
+  font-family: inherit;
+}
+
+/* Placeholder text style */
+input::placeholder {
+  color: #ffb6e6;
+  opacity: 0.7;
+}
+
+/* Custom checkbox styling */
+input.task-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 24px;
+  height: 25px;
+  cursor: pointer;
+  background-image: url('icons/heart.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+  vertical-align: middle;
+  margin-right: 8px;
+  display: inline-block;
+  border-radius: 5px; /* optional for smooth edges */
+}
+
+input.task-checkbox:checked {
+  background-image: url('icons/filled_heart.png');
+}
+
+/* Remove bullets and padding from list */
+ul {
+  list-style-type: none;
+  padding-left: 0;
+  margin-top: 10px;
+}
+
+/* Task list items spacing and layout */
+ul li {
+  margin-bottom: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  font-weight: normal;
+  color: white;
+}
+
+/* Delete button styling */
+button.delete-button {
+  background: white;
+  border: none;
+  cursor: pointer;
+  margin-left: 20px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-weight: bold;
+  color: #FF9FD6;
+  transition: background-color 0.3s ease;
+}
+
+button.delete-button:hover {
+  background-color: #FFC1E3;
+}
+
+/* General button styling */
+button {
+  border: none;
+  margin-top: 10px;
+  border-radius: 20px;
+  background: white;
+  color: #FF9FD6;
+  padding: 8px 15px;
+  font-family: inherit;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #FFC1E3;
+}
